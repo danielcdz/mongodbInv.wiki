@@ -13,7 +13,7 @@ Después de descargar esto solo debemos abrir el instalador y seguir los pasos d
 Debemos ingresar al siguiente [link](https://pecl.php.net/package/mongodb) seleccionar la versión que deseemos en las letras DLL, posterior a esto seleccionaremos la versión de PHP que estemos utilizando.
 Se descargará un archivo .zip, el cual contendrá nuestros drivers. Debemos proceder a copiar y pegarlos en nuestra carpeta ext de PHP. Una vez hecho esto debemos ingresar al archivo php.ini y agregar las extensiones de nuestros drivers.
 
-#Instalar la librería de MongoDB para Codeigniter
+# Instalar la librería de MongoDB para Codeigniter
 Debemos ingresar a este [repositorio ](https://github.com/intekhabrizvi/codeigniter-mongodb-library) de GitHub y descargar el proyecto.
 El proyecto contiene una carpeta llamada **application** dentro de esta carpeta se encuentran las carpetas libraries y config, debemos copiar los archivos que se encuentran en estas carpetas y pegarlos en las mismas carpetas de nuestro proyecto.
 Además debemos abrir el archivo config/autoload.php y añadir lo siguiente  'mongo_db' en el arreglo `$autoload['libraries']` .
